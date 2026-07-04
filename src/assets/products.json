@@ -1,0 +1,94 @@
+{
+  "tirzepatide": {
+    "name": "Tirzepatide",
+    "description": "",
+    "plans": {
+      "6-month": {
+        "price": "$1,349.00",
+        "priceMonth": "$199.00",
+        "promo": "",
+        "amountSaved": "* $107 a month savings!",
+        "amountSavedDescription": "You will save $107 a month for paying 6 months up front ($645 Total Savings) vs. our monthly installment plan.",
+        "percentageSaved": "Save up to 32%",
+        "percentageSavedDescription": "You will save big by paying for our 6 month program up front.",
+        "planDuration": "Half yearly",
+        "badge": "Best Price",
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months",
+	"totalSavings": "$645" 
+      },
+      "3-month": {
+        "price": "$749.00",
+        "priceMonth": "$249.67",
+        "promo": "",
+        "amountSaved": "* $66 a month savings!",
+        "amountSavedDescription": "You will save $66 a month for paying 3 months up front ($198 Total Savings) vs. our monthly installment plan.",
+        "percentageSaved": "Save up to 20%",
+        "percentageSavedDescription": "You will save big by paying for our 3 month program up front.",
+        "planDuration": "Quarterly",
+        "badge": "Big Savings",
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months",
+	"totalSavings": "$198" 
+      },
+      "monthly": {
+        "price": "$349.00",
+        "promo": "$249.00 / 1st month",
+        "afterpromo": "$349.00 Thereafter",
+        "amountSaved": "",
+        "amountSavedDescription": "",
+        "percentageSaved": "Monthly Supply Program",
+        "percentageSavedDescription": "You'll receive a monthly supply of medication, billed monthly.",
+        "planDuration": "Monthly",
+        "badge": "Great Price",
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      }
+    }
+  },
+  "semaglutide": {
+    "name": "Semaglutide",
+    "description": "",
+    "plans": {
+      "6-month": {
+        "price": "$899.00",
+        "priceMonth": "$159.00",
+        "amountSaved": "* $90 a month savings!",
+        "amountSavedDescription": "You will save $90 a month for paying 6 months up front ($545 Total Savings) vs. our monthly installment plan",
+        "percentageSaved": "Save up to 37%",
+        "percentageSavedDescription": "You will save big by paying for our 6 month program up front.",
+        "planDuration": "Quarterly",
+        "badge": "Big Savings",
+        "shippingInterval": "3 Month supply today & 3 more in 90 Days.",
+        "billingInterval": "Billed Every 6 Months",
+	"totalSavings": "$545" 
+      },
+      "3-month": {
+        "price": "$499.00",
+        "priceMonth": "$166.33",
+        "amountSaved": "* $66 a month savings!",
+        "amountSavedDescription": "You will save $66 a month for paying 3 months up front ($198 Total Savings) vs. our monthly installment plan",
+        "percentageSaved": "Save up to 28%",
+        "percentageSavedDescription": "You will save big by paying for our 3 month program up front.",
+        "planDuration": "Quarterly",
+        "badge": "Big Savings",
+        "shippingInterval": "3 Months Supply",
+        "billingInterval": "Billed Every 3 Months",
+	"totalSavings": "$198" 
+      },
+      "monthly": {
+        "price": "$249.00",
+        "promo": "$199.00 / 1st month",
+        "afterpromo": "$249.00 Thereafter",
+        "amountSaved": "",
+        "amountSavedDescription": "",
+        "percentageSaved": "Monthly Supply Program",
+        "percentageSavedDescription": "You'll receive a monthly supply of medication, billed monthly.",
+        "planDuration": "Monthly",
+        "badge": "Great Price",
+        "shippingInterval": "Monthly Supply",
+        "billingInterval": "Billed Monthly"
+      }
+    }
+  }
+}

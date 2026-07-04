@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@theme {
+  --breakpoint-*: initial;             /* reset */
+  --breakpoint-tablet: 40rem;
+  --breakpoint-laptop: 64rem;
+  --breakpoint-desktop: 80rem;
+}
+
+@layer base {
+
+  
+  :root {
+    --background: 210 30% 98%;
+    --foreground:  0 0% 0%; 
+
+   --card: 210 25% 97%;
+    --card-foreground: 215 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+ --primary: 0 0% 10%;
+--primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 96%;   
+    --secondary-foreground: 215 25% 25%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+     --accent: 0 0% 10%; 
+  --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+  --border: 0 0% 80%; 
+    --input: 0 0% 80%;
+    --ring: 0 0% 10%;
+
+    --radius: 1rem;
+    
+    --gradient-orange: linear-gradient(135deg, hsl(28 89% 65%), hsl(32 85% 72%));
+    --gradient-orange-soft: linear-gradient(180deg, hsl(32 100% 96%), hsl(0 0% 100%));
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    
+    --breakpoint-tablet: 40rem;
+    --breakpoint-laptop: 64rem;
+    --breakpoint-desktop: 80rem;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 10%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 0 0% 10%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 10%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Red Hat Display', sans-serif;
+  }
+}
+
+/* mobile */
+@media (max-width:480px) {
+  button.hero{
+    font-size: 1.4rem;
+    line-height: 1.5rem;
+    width: 100% !important;
+    max-width: none;
+  }
+}
+
+.bg-hero-gradient {
+  background: radial-gradient(
+    circle at 50% 0%, 
+    hsl(0 0% 100%) 0%, 
+    hsl(0 0% 96%) 50%, 
+    hsl(0 0% 90%) 100%
+  );
+}
+
+/* desktop */
+@media (min-width:480px) {
+  button.hero{
+    font-size: 1.4rem;
+    line-height: 1.5rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+.font-bolder{
+  font-weight: 800;
+}
+
+button[role="combobox"], input{
+  border: solid 2px  #bcc1d2 !important;
+}
+
+/* Questionnaire dropdowns — theme primary (#1a1a1a) */
+.questionnaire-page button[role="combobox"]:focus,
+.questionnaire-page button[role="combobox"][data-state="open"] {
+  border-color: hsl(var(--primary)) !important;
+  box-shadow: 0 0 0 2px hsl(var(--primary) / 0.2);
+}
+
+.questionnaire-page [data-radix-select-viewport] [data-highlighted] {
+  background-color: hsl(var(--primary) / 0.1) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.questionnaire-page [data-radix-select-viewport] [data-state="checked"] svg {
+  color: hsl(var(--primary)) !important;
+}
+
+hr{
+border-color: #bcc1d2;
+}
+a{
+  line-break: anywhere;
+}
+
+.text-xxs{
+      font-size: 0.65rem;
+}
+
+.summary-icon{
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* Updated Card Backgrounds with White-to-Grey Radial Gradient */
+.card-bg.tirzepatide {
+  background: 
+    url('./assets/product_image.png') right -15px center / 140px auto no-repeat,
+    radial-gradient(
+      circle at 50% 0%, 
+      hsl(0 0% 100%) 0%, 
+      hsl(0 0% 96%) 60%, 
+      hsl(0 0% 90%) 100%
+    );
+}
+
+.card-bg.semaglutide {
+  background: 
+    url('./assets/product_image.png') right -15px center / 140px auto no-repeat,
+    radial-gradient(
+      circle at 50% 0%, 
+      hsl(0 0% 100%) 0%, 
+      hsl(0 0% 96%) 60%, 
+      hsl(0 0% 90%) 100%
+    );
+}
+.card-bg{
+  cursor: pointer;
+  height: 330px;
+  /* background-size: 70% auto !important; */
+}
+
+@media screen and (max-width: 768px) {
+  .card-bg{
+    height: 260px;
+    /* background-size: 70% auto !important; */
+  }
+}
+
+.toggle{
+  background: linear-gradient(90deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 100%);
+}
+
+/* Checkout plan cards — use theme primary */
+.toggle-selected {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--primary) / 0.82) 100%
+  );
+}
+
+.best-price-label {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--primary) / 0.88) 100%
+  );
+}
+
+@keyframes shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.animate-shine {
+  animation: shine 3.5s infinite linear;
+}
+
+@keyframes graphLine {
+  from {
+    stroke-dashoffset: 1000;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-graphLine {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: graphLine 2s ease forwards;
+}
